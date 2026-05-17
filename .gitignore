@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Data files (keep structure, ignore content)
+daily/*.jsonl
+knowledge/concepts/*.md
+knowledge/connections/*.md
+
+# Logs
+*.log
+
+# UV lock file (optional - can be committed for reproducibility)
+# uv.lock
+
+# Claude settings (keep example, ignore local)
+.claude/settings.local.json
+.claude/worktrees/
